@@ -37,8 +37,8 @@
         "sort-packages": true
     },
     "scripts": {
-        "test": "vendor/bin/phpunit",
-        "lint": "vendor/bin/pint"
+        "test": "@php vendor/bin/phpunit",
+        "lint": "@php vendor/bin/pint"
     },
     "minimum-stability": "stable",
     "prefer-stable": true
